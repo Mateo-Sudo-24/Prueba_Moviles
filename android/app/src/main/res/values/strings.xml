@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Foto Location</string>
+    
+    <!-- Main Activity -->
+    <string name="titulo_principal">Foto con Ubicación</string>
+    <string name="btn_tomar_foto">Tomar Foto</string>
+    <string name="btn_ver_historial">Ver Historial</string>
+    <string name="ubicacion_no_disponible">Ubicación: No disponible</string>
+    <string name="link_maps">Link de Google Maps</string>
+    <string name="foto_capturada">Foto capturada</string>
+    
+    <!-- Historial Activity -->
+    <string name="titulo_historial">Historial de Fotos con Ubicación</string>
+    <string name="ver_en_maps">Ver en Google Maps</string>
+    <string name="foto_guardada">Foto guardada</string>
+    
+    <!-- Mensajes Toast -->
+    <string name="permisos_necesarios">Se necesitan permisos de cámara y ubicación</string>
+    <string name="ubicacion_no_obtenida">No se pudo obtener la ubicación</string>
+    <string name="guardado_exitoso">Foto y ubicación guardadas exitosamente</string>
+    <string name="error_guardar">Error al guardar: %1$s</string>
+    
+    <!-- Permisos -->
+    <string name="permiso_camara_racional">La aplicación necesita acceso a la cámara para tomar fotos</string>
+    <string name="permiso_ubicacion_racional">La aplicación necesita acceso a tu ubicación para guardar donde se tomó la foto</string>
+</resources>
